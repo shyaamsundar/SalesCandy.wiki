@@ -1,5 +1,3 @@
-# Welcome to the SalesCandy wiki!
-
 <!DOCTYPE html>
 <html>
 <style>
@@ -12,15 +10,22 @@ input[type=text], select {
     border-radius: 4px;
     box-sizing: border-box;
 }
+
+
+
 </style>
 <body>
+
 
 <div>
   <form action="/action_page.php">
     <label for="fname">First Name</label>
     <input type="text" id="fname" name="firstname" placeholder="Your name..">
 
-</form>
+    <label for="lname">Last Name</label>
+    <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+  </form>
 </div>
 
 </body>
