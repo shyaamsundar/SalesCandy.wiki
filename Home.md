@@ -12,6 +12,7 @@ input[type=text], select {
     border-radius: 4px;
     box-sizing: border-box;
 }
+</style>
 <body>
 
 <div>
